@@ -117,7 +117,7 @@ ul.punkte li::before {
   background: var(--klecksblau);
 }
 
-.bald {
+.knopf {
   display: inline-block;
   margin-top: 12px;
   padding: 10px 24px;
@@ -125,7 +125,10 @@ ul.punkte li::before {
   background: var(--tinte);
   color: var(--papier);
   font-weight: 700;
+  text-decoration: none;
 }
+
+.knopf:hover, .knopf:focus-visible { background: var(--klecksblau); }
 
 .folgen { margin-top: 48px; }
 
