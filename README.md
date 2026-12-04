@@ -2,14 +2,17 @@
 
 **Gemalte Tiergeschichten zum Einschlafen**
 
-Hier entsteht die Homepage zu den Kleckstieren: ruhige, in Aquarell gemalte Tiergeschichten für Kinder von 3 bis 7 Jahren.
+Die Homepage zu den Kleckstieren: ruhige Gutenachtgeschichten mit Tieren im Aquarellstil, für Kinder von 3 bis 7 Jahren.
 
-Die Seite ist im Aufbau.
+Adresse: https://rmarkworth.github.io/Kleckstiere/
 
 ## Aufbau
 
-- `index.html` – Startseite (Platzhalter)
-- `folgen/` – später je Folge eine Seite mit eingebettetem Video
-- `bilder/` – später Logo, Banner und Vorschaubilder
+- `index.html`, `style.css` – Startseite
+- `bilder/` – Banner, Kanalbild und Vorschaubilder der Folgen
+- `schrift/` – Caveat Brush und Nunito (SIL Open Font License, Lizenztexte liegen daneben)
+- `folgen/` – später je Folge eine Seite
 
-Alle Rechte an Texten, Bildern und Tönen vorbehalten.
+Die Seite lädt nichts von fremden Servern (keine Schriften, keine eingebetteten Videos, keine Zählung). Impressum und Datenschutz stehen auf roncartoons.de.
+
+Alle Rechte an Texten, Bildern und Tönen vorbehalten; die Schriften stehen unter ihrer eigenen Lizenz.
