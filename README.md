@@ -4,7 +4,7 @@
 
 Die Homepage zu den Kleckstieren: ruhige Gutenachtgeschichten mit Tieren im Aquarellstil, für Kinder von 3 bis 7 Jahren.
 
-Adresse: https://rmarkworth.github.io/Kleckstiere/
+Adresse: https://kleckstiere.de/
 
 ## Aufbau
 
