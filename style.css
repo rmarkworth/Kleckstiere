@@ -1,5 +1,5 @@
-@font-face { font-family: "Caveat Brush"; src: url("schrift/CaveatBrush-Regular.ttf") format("truetype"); font-display: swap; }
-@font-face { font-family: "Nunito"; src: url("schrift/Nunito.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Caveat Brush"; src: url("schrift/CaveatBrush-Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("schrift/Nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
 
 :root {
   --papier: #faf6ee;
@@ -139,3 +139,14 @@ p { margin: 0; }
 @media (max-width: 900px) { .werden-reihe { grid-template-columns: 1fr 1fr; } .werden-reihe p { grid-column: 1 / -1; max-width: none; } }
 @media (max-width: 560px) { .werden-reihe { grid-template-columns: 1fr; } .werden-reihe img { max-width: 320px; margin-inline: auto; } }
 .werden, .schluss { min-height: 0; }
+
+/* Impressum und Datenschutz */
+.kopf-schlicht { background: var(--nacht); color: #fff; padding: 12px 0; display: flex; justify-content: center; }
+.recht { width: min(760px, 100% - clamp(40px, 10vw, 160px)); margin: clamp(40px, 8vh, 88px) auto; }
+.recht h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); text-align: left; margin-bottom: 28px; }
+.recht h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); text-align: left; margin: 36px 0 10px; }
+.recht p { max-width: 68ch; margin: 0 0 14px; }
+.recht a { color: var(--klecks); text-underline-offset: 3px; }
+.recht a:hover { text-decoration-thickness: 2px; }
+.stand-text { color: var(--leise); font-size: .95rem; margin-top: 32px; }
+.fuss a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
