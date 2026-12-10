@@ -150,3 +150,5 @@ p { margin: 0; }
 .recht a:hover { text-decoration-thickness: 2px; }
 .stand-text { color: var(--leise); font-size: .95rem; margin-top: 32px; }
 .fuss a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
+.recht ul.links { list-style: none; padding: 0; margin: 0 0 14px; max-width: 68ch; }
+.recht ul.links li { margin: 0 0 10px; }
