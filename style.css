@@ -118,9 +118,10 @@ p { margin: 0; }
 }
 @media (max-width: 560px) {
   body { font-size: 17px; }
-  .leiste ul li:first-child { display: none; }
-  .leiste ul li:nth-child(2) { display: none; }
-  .leiste ul a { padding: 0 10px; }
+  .leiste ul li:nth-child(2), .leiste ul li:nth-child(3) { display: none; }
+  .leiste ul a { padding: 0 8px; font-size: .95rem; }
+  .leiste .marke span { display: none; }
+  .leiste { gap: 8px; }
   .leiste ul { gap: 2px; }
   .held-aktion { flex-direction: column; width: min(100% - 48px, 420px); }
   .knopf { width: 100%; }
@@ -152,3 +153,43 @@ p { margin: 0; }
 .fuss a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
 .recht ul.links { list-style: none; padding: 0; margin: 0 0 14px; max-width: 68ch; }
 .recht ul.links li { margin: 0 0 10px; }
+
+/* Startseite: Einleitungen, Fragen, Schlusszeile */
+.einleitung { max-width: 62ch; margin: -20px 0 28px; font-size: 1.15rem; }
+.eltern .einleitung { margin: -20px 0 24px; }
+.karten-fuss { margin-top: 28px; color: var(--leise); }
+.karte-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.knopf.zweit-hell { background: transparent; color: var(--klecks); }
+.knopf.zweit-hell:hover { background: rgba(59,78,140,.08); color: var(--klecks); }
+.knopf.aus { background: var(--rand); color: var(--tinte); border-color: var(--rand); cursor: default; }
+.knopf.aus:hover { transform: none; box-shadow: none; background: var(--rand); }
+.werden-text { display: flex; flex-direction: column; gap: 14px; }
+.werden-text p { font-size: 1.2rem; max-width: 34ch; }
+.fragen { min-height: 0; }
+.fragenliste { max-width: 820px; }
+.fragenliste details { border-top: 1px solid var(--rand); padding: 4px 0; }
+.fragenliste details:last-child { border-bottom: 1px solid var(--rand); }
+.fragenliste summary { cursor: pointer; list-style: none; padding: 14px 36px 14px 0; position: relative; min-height: 44px; }
+.fragenliste summary::-webkit-details-marker { display: none; }
+.fragenliste summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font: 700 1.6rem/1 "Nunito", sans-serif; color: var(--klecks); }
+.fragenliste details[open] summary::after { content: "–"; }
+.fragenliste summary h3 { font-size: 1.6rem; display: inline; }
+.fragenliste details p { padding: 0 36px 18px 0; max-width: 64ch; }
+.schluss .projekt { font-size: 1rem; color: #dfe5f5; margin: 6px 0 0; }
+.schluss .projekt a { color: #fff; }
+
+/* Folgenseiten */
+.folge { width: min(860px, 100% - clamp(40px, 10vw, 160px)); margin: clamp(24px, 5vh, 56px) auto 0; }
+.krumen ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0 0 18px; padding: 0; font-size: .95rem; color: var(--leise); }
+.krumen li + li::before { content: "›"; margin: 0 10px; }
+.krumen a { color: var(--leise); text-underline-offset: 3px; }
+.folge h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); text-align: left; margin-bottom: 12px; }
+.folge h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); margin: 38px 0 12px; }
+.folge p { max-width: 66ch; margin: 0 0 14px; }
+.stand-folge { color: var(--leise); font-weight: 700; }
+.folge-bild { display: block; margin: 22px 0 18px; overflow: hidden; border-radius: var(--kante); border: 1px solid var(--rand); box-shadow: 0 6px 24px rgba(40,45,70,.1); }
+.folge-bild img { width: 100%; height: auto; transition: transform .45s ease; }
+a.folge-bild:hover img { transform: scale(1.02); }
+.folge-aktion { margin: 0 0 8px; }
+.weitere { margin-top: clamp(40px, 8vh, 88px); padding: clamp(40px, 7vh, 72px) 0; background: #f3ecdd; }
+.weitere h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); margin-bottom: 24px; }
