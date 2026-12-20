@@ -1,36 +1,72 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Datenschutzerklärung – Kleckstiere</title>
-<link rel="canonical" href="https://kleckstiere.de/datenschutz.html">
 <meta name="description" content="Datenschutzerklärung von Kleckstiere, den gemalten Gutenachtgeschichten.">
+<link rel="canonical" href="https://kleckstiere.de/datenschutz.html">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#1f3763">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kleckstiere.de/datenschutz.html">
+<meta property="og:site_name" content="Kleckstiere">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Datenschutzerklärung – Kleckstiere">
+<meta property="og:description" content="Datenschutzerklärung von Kleckstiere, den gemalten Gutenachtgeschichten.">
+<meta property="og:image" content="https://kleckstiere.de/bilder/teilen_2.jpg">
+<meta property="og:image:secure_url" content="https://kleckstiere.de/bilder/teilen_2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Kleckstiere: Gemalte Tiergeschichten zum Einschlafen">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf6ee">
 <link rel="icon" href="bilder/favicon.png">
 <link rel="apple-touch-icon" href="bilder/apple-touch-icon.png">
 <link rel="preload" href="schrift/CaveatBrush-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="schrift/Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+@font-face { font-family: "Nunito"; src: url("schrift/Nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Caveat Brush"; src: url("schrift/CaveatBrush-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+:root {
+  --p-bg: #faf6ee; --p-surface: #eeebe5; --p-ink: #282d46; --p-muted: #646879;
+  --p-accent: #3b4e8c; --p-accent-ink: #faf6ee; --p-action: #3b4e8c; --p-action-ink: #faf6ee;
+  --p-inv-bg: #282d46; --p-inv-surface: #343951; --p-inv-ink: #faf6ee; --p-inv-muted: #aaaab0;
+  --p-inv-accent: #faf6ee; --p-inv-accent-ink: #282d46; --p-inv-action: #faf6ee; --p-inv-action-ink: #282d46;
+  --font-display: "Caveat Brush", "Nunito", system-ui, sans-serif;
+  --font-text: "Nunito", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: 0em;
+  --display-tracking-xl: 0em;
+}
+</style>
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body>
-<a class="sprung" href="#inhalt">Zum Inhalt</a>
-
-<header class="kopf-schlicht">
-  <nav class="leiste" aria-label="Hauptmenü">
-    <a class="marke" href="./">
-      <img src="bilder/kanalbild.jpg" alt="" width="44" height="44">
-      <span>Kleckstiere</span>
-    </a>
-    <ul>
-      <li><a href="./">Zur Startseite</a></li>
-      <li><a href="https://www.youtube.com/@kleckstiere">Zum Kanal</a></li>
-    </ul>
-  </nav>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="geschichten.html">Geschichten</a></div><div class="nav__item"><a class="nav__link" href="piet.html">Piet</a></div><div class="nav__item"><a class="nav__link" href="./#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="./#fragen">Fragen</a></div></nav>
+    <div class="nav__actions"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
 </header>
 
-<main id="inhalt">
-  <article class="recht">
+<main id="top">
+
+<section class="section section--recht" id="recht">
+  <div class="wrap"><article class="recht">
     <h1>Datenschutzerklärung</h1>
     <h2>1. Verantwortlicher</h2>
     <p>Ronald Markworth<br>Am Tempelgraben 17<br>13158 Berlin<br>Telefon: +49 30 4679 6443<br>E-Mail: <a href="mailto:roncartoons@web.de">roncartoons@web.de</a></p>
@@ -48,19 +84,42 @@
     <h2>7. Verschlüsselung</h2>
     <p>Diese Website wird über GitHub Pages per HTTPS (TLS) ausgeliefert. Du erkennst das am Schloss-Symbol in der Adresszeile deines Browsers.</p>
     <p class="stand-text">Stand: Dezember 2026</p>
-  </article>
+  
+  </article></div>
+</section>
 </main>
 
-<footer class="fuss">
-  <div class="rahmen">
-    <span>© Ronald Markworth</span>
-    <nav aria-label="Rechtliches">
-      <a href="kontakt.html">Kontakt</a>
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html" aria-current="page">Datenschutz</a>
-      <a href="https://roncartoons.de/">roncartoons.de</a>
-    </nav>
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Gute Nacht.</h2>
+        <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+          <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="geschichten.html">Alle Geschichten</a></li><li><a href="piet.html">Piet</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="./#eltern">Für Eltern</a></li><li><a href="./#fragen">Fragen</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; Ronald Markworth</span>
+        <div class="socials"></div>
+      </div>
+    </div>
   </div>
 </footer>
+<nav class="actionbar" aria-label="Schnellaktion"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
 </body>
 </html>

@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mato macht zu – Gutenachtgeschichte mit Gürteltier | Kleckstiere</title>
-<link rel="canonical" href="https://kleckstiere.de/folgen/mato-macht-zu.html">
 <meta name="description" content="Gürteltier Mato rollt sich bei jedem Rascheln zur Kugel zusammen. Eine ruhige Gutenachtgeschichte über Angst und Mut für Kinder von 3 bis 7. Gut 5 Minuten.">
-<meta property="og:type" content="video.other">
+<link rel="canonical" href="https://kleckstiere.de/folgen/mato-macht-zu.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://kleckstiere.de/folgen/mato-macht-zu.html">
 <meta property="og:site_name" content="Kleckstiere">
 <meta property="og:locale" content="de_DE">
@@ -19,128 +21,185 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1f3763">
+<meta name="theme-color" content="#faf6ee">
 <link rel="icon" href="../bilder/favicon.png">
 <link rel="apple-touch-icon" href="../bilder/apple-touch-icon.png">
 <link rel="preload" href="../schrift/CaveatBrush-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../schrift/Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../assets/icons/icon.css">
+<style>
+@font-face { font-family: "Nunito"; src: url("../schrift/Nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Caveat Brush"; src: url("../schrift/CaveatBrush-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+:root {
+  --p-bg: #faf6ee; --p-surface: #eeebe5; --p-ink: #282d46; --p-muted: #646879;
+  --p-accent: #3b4e8c; --p-accent-ink: #faf6ee; --p-action: #3b4e8c; --p-action-ink: #faf6ee;
+  --p-inv-bg: #282d46; --p-inv-surface: #343951; --p-inv-ink: #faf6ee; --p-inv-muted: #aaaab0;
+  --p-inv-accent: #faf6ee; --p-inv-accent-ink: #282d46; --p-inv-action: #faf6ee; --p-inv-action-ink: #282d46;
+  --font-display: "Caveat Brush", "Nunito", system-ui, sans-serif;
+  --font-text: "Nunito", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: 0em;
+  --display-tracking-xl: 0em;
+}
+</style>
 <link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="../assets/moments/moments.js"><link rel="modulepreload" href="../assets/moments/lib.js">
+<link rel="modulepreload" href="../assets/moments/picture-develops/moment.js">
 <script type="application/ld+json">
-[
-  {
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Kleckstiere",
-        "item": "https://kleckstiere.de/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Alle Geschichten",
-        "item": "https://kleckstiere.de/geschichten.html"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Mato macht zu",
-        "item": "https://kleckstiere.de/folgen/mato-macht-zu.html"
-      }
-    ],
-    "@context": "https://schema.org"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    "name": "Mato macht zu: Gutenachtgeschichte mit Gürteltier und Eule",
-    "description": "Gürteltier Mato rollt sich bei jedem Rascheln zur Kugel zusammen. Eine ruhige Gutenachtgeschichte über Angst und Mut für Kinder von 3 bis 7. Gut 5 Minuten.",
-    "thumbnailUrl": "https://kleckstiere.de/bilder/v03_mato.jpg",
-    "uploadDate": "2026-12-11T17:00:00+01:00",
-    "duration": "PT5M22S",
-    "contentUrl": "https://www.youtube.com/watch?v=v9fazXhyOt0",
-    "inLanguage": "de",
-    "isFamilyFriendly": true
-  }
-]
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kleckstiere",
+      "item": "https://kleckstiere.de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Alle Geschichten",
+      "item": "https://kleckstiere.de/geschichten.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mato macht zu",
+      "item": "https://kleckstiere.de/folgen/mato-macht-zu.html"
+    }
+  ]
+}
 </script>
 </head>
 <body>
-<a class="sprung" href="#inhalt">Zum Inhalt</a>
-
-<header class="kopf-schlicht">
-  <nav class="leiste" aria-label="Hauptmenü">
-    <a class="marke" href="../">
-      <img src="../bilder/kanalbild.jpg" alt="" width="44" height="44">
-      <span>Kleckstiere</span>
-    </a>
-    <ul>
-      <li><a href="../geschichten.html">Geschichten</a></li>
-      <li><a href="../piet.html">Piet</a></li>
-      <li><a href="../#eltern-titel">Für Eltern</a></li>
-      <li><a href="../#fragen">Fragen</a></li>
-      <li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li>
-    </ul>
-  </nav>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <a class="nav__logo" href="../"><img src="../bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="../geschichten.html">Geschichten</a></div><div class="nav__item"><a class="nav__link" href="../piet.html">Piet</a></div><div class="nav__item"><a class="nav__link" href="../#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="../#fragen">Fragen</a></div></nav>
+    <div class="nav__actions"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
 </header>
 
-<main id="inhalt">
-  <article class="folge">
-    <nav class="krumen" aria-label="Brotkrumen">
-      <ol>
-        <li><a href="../">Kleckstiere</a></li>
-        <li><a href="../geschichten.html">Alle Geschichten</a></li>
-        <li aria-current="page">Mato macht zu</li>
-      </ol>
-    </nav>
-    <h1>Mato macht zu: Gutenachtgeschichte mit Gürteltier und Eule</h1>
-    <p class="stand-folge">Folge 3 · 5:22 Minuten · für Kinder von 3 bis 7 Jahren</p>
-    <a class="folge-bild" href="https://www.youtube.com/watch?v=v9fazXhyOt0"><img src="../bilder/v03_mato.jpg" alt="Gürteltier Mato späht mit einem Auge aus seiner Kugel, die kleine Eule Nuni steht im Bach" width="1280" height="720" fetchpriority="high"></a>
-    <p class="folge-aktion"><a class="knopf" href="https://www.youtube.com/watch?v=v9fazXhyOt0">Auf YouTube ansehen</a></p>
-    <h2>Worum es geht</h2>
-    <p>Weit, weit weg, wo das Gras höher ist als du, wohnt Mato. Bei jedem Rascheln rollt er sich zur Kugel zusammen. Schnapp, zu! In seiner Kugel ist es dunkel und still und sicher. Draußen klopft die kleine Eule Nuni: Tock, tock. „Mato? Komm raus!“ „Gleich.“ Aber wenn Mato endlich aufgeht, ist der glitzernde Käfer längst fort.</p>
-    <p>Dann ziehen dunkle Wolken auf. Mato kullert als Kugel den Hang hinunter, bis in einen Bach ohne Wasser. Es beginnt zu regnen, und Nuni braucht ihn. Diesmal muss Mato etwas Neues versuchen.</p>
-    <h2>Für Eltern</h2>
-    <p>Eine Geschichte über Angst und Mut und darüber, für einen Freund offen zu bleiben. Matos Angst wird nicht kleingeredet, sein Zusammenrollen ist verständlich. Wer nach der Geschichte noch reden mag: Wo machst du manchmal zu, und was hilft dir dann?</p>
-  </article>
-  <section class="weitere" aria-labelledby="weitere-titel">
-    <div class="rahmen">
-      <h2 id="weitere-titel">Weitere Geschichten</h2>
-      <div class="karten">
-        <article class="karte">
-          <a class="bildlink" href="../folgen/alles-gut-olo.html" tabindex="-1" aria-hidden="true"><img src="../bilder/02_olo.jpg" alt="Axolotl Olo lächelt am Seegrund, vor ihm liegen ein paar Steine, daneben schwimmt Fisch Flitz" width="720" height="405" loading="lazy"></a>
-          <div class="karte-text">
-            <p class="stand jetzt">Jetzt auf YouTube · 4 ½ Minuten</p>
-            <h3><a href="../folgen/alles-gut-olo.html">Alles gut, Olo?</a></h3>
-            <p>Axolotl Olo lächelt immer und sagt zu allem „Alles gut!“, auch wenn Fisch Flitz ihm jeden Tag den Steinturm umwirft. Eine Geschichte über Gefühle.</p>
-            <div class="karte-links"><a class="knopf klein" href="../folgen/alles-gut-olo.html">Mehr zur Geschichte</a><a class="knopf klein zweit-hell" href="https://www.youtube.com/watch?v=4pdR6iUtcGg">Auf YouTube ansehen</a></div>
-          </div>
-        </article>
-        <article class="karte">
-          <a class="bildlink" href="../folgen/runa-lacht.html" tabindex="-1" aria-hidden="true"><img src="../bilder/04_runa.jpg" alt="Zwei Papageientaucher liegen bäuchlings im Sand und sehen einander an" width="720" height="405" loading="lazy"></a>
-          <div class="karte-text">
-            <p class="stand jetzt">Jetzt auf YouTube · etwa 6 Minuten</p>
-            <h3><a href="../folgen/runa-lacht.html">Runa lacht</a></h3>
-            <p>Papageientaucher Runa lacht jedes Mal, wenn ihr Freund Jonte beim Landen auf den Bauch plumpst. Bis sie eines Tages selbst plumpst. Eine Geschichte über Auslachen und Mitgefühl.</p>
-            <div class="karte-links"><a class="knopf klein" href="../folgen/runa-lacht.html">Mehr zur Geschichte</a><a class="knopf klein zweit-hell" href="https://www.youtube.com/watch?v=zOumx8zBh1g">Auf YouTube ansehen</a></div>
-          </div>
-        </article>
-      </div>
-      <p class="karten-fuss"><a href="../geschichten.html">Alle Geschichten</a></p>
+<main id="top" class="m-mitte">
+<section class="hero hero--split" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Mato macht zu: Gute&shy;nacht&shy;geschichte mit Gürteltier und Eule</h1>
+      <p class="hero__lead">Folge 3 · 5:22 Minuten · für Kinder von 3 bis 7 Jahren</p>
+      <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/watch?v=v9fazXhyOt0">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
     </div>
-  </section>
+    <div class="hero__media span-6 start-7"><a class="frame frame--photo frame--wide" href="https://www.youtube.com/watch?v=v9fazXhyOt0"><img class="frame__img" src="../bilder/v03_mato.jpg" srcset="../bilder/v03_mato_640.jpg 640w, ../bilder/v03_mato.jpg 1280w" sizes="(max-width: 639px) 342px, 1280px" alt="Gürteltier Mato späht mit einem Auge aus seiner Kugel, die kleine Eule Nuni steht im Bach" width="1280" height="720" fetchpriority="high"></a></div>
+  </div></div>
+</section>
+
+<section class="section" id="worum" aria-labelledby="worum-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5">
+        <div class="section-head"><h2 id="worum-h">Die Geschichte</h2></div>
+        <p class="t-lead">Weit, weit weg, wo das Gras höher ist als du, wohnt Mato. Bei jedem Rascheln rollt er sich zur Kugel zusammen. Schnapp, zu! In seiner Kugel ist es dunkel und still und sicher. Draußen klopft die kleine Eule Nuni: Tock, tock. „Mato? Komm raus!“ „Gleich.“ Aber wenn Mato endlich aufgeht, ist der glitzernde Käfer längst fort.</p>
+        <p class="t-lead">Dann ziehen dunkle Wolken auf. Mato kullert als Kugel den Hang hinunter, bis in einen Bach ohne Wasser. Es beginnt zu regnen, und Nuni braucht ihn. Diesmal muss Mato etwas Neues versuchen.</p>
+        
+      </div>
+      <figure class="frame frame--photo frame--paper frame--figur span-6 start-7" data-moment="picture-develops"><img class="frame__img frame__img--contain" src="../bilder/klecks_figur_gross.webp" alt="Ein blauer Klecks mit zwei Punktaugen, das Zeichen der Kleckstiere" width="760" height="635" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="eltern" aria-labelledby="eltern-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5">
+        <div class="section-head"><h2 id="eltern-h">Für Eltern</h2></div>
+        <p class="t-lead">Eine Geschichte über Angst und Mut und darüber, für einen Freund offen zu bleiben. Matos Angst wird nicht kleingeredet, sein Zusammenrollen ist verständlich. Wer nach der Geschichte noch reden mag: Wo machst du manchmal zu, und was hilft dir dann?</p>
+        
+      </div>
+      <div class="frame frame--photo frame--paper frame--klecks span-6 start-7"><img class="frame__img frame__img--contain" src="../bilder/klecks_schlaf_gross.webp" alt="Der schlafende Klecks" width="760" height="665" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="echt" aria-labelledby="echt-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-6">
+        <div class="section-head"><p class="t-small muted">Und in echt?</p><h2 id="echt-h">Können sich alle Gürteltiere einrollen?</h2></div>
+        <p>Nein. Nur die Kugelgürteltiere aus Südamerika schaffen es, sich ganz zu einer Kugel zu schließen. Kopf und Schwanz passen dann genau in die Lücke. Alle anderen Gürteltiere laufen weg oder graben sich ein.</p>
+        <p>Der Panzer besteht aus kleinen Knochenplatten. In der Mitte sitzen bewegliche Gürtel, daher der Name.</p>
+        <p>Erfunden ist, dass ein Gürteltier und eine Eule Freunde werden.</p>
+        
+      </div>
+      <div class="frame frame--photo frame--paper frame--figur span-6 start-7"><img class="frame__img frame__img--contain" src="../bilder/klecks_avatar_gross.webp" alt="Ein blauer Klecks mit zwei Punktaugen, das Zeichen der Kleckstiere" width="760" height="760" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="weitere" aria-labelledby="weitere-h">
+  <div class="wrap">
+    <div class="section-head section-head--row"><h2 id="weitere-h">Weitere Geschichten</h2><a class="link" href="../geschichten.html">Alle Geschichten ansehen</a></div>
+    <div class="grid karten">
+<article class="card card--open span-6">
+  <a class="panel panel--top" href="../folgen/alles-gut-olo.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="../bilder/02_olo.jpg" alt="Axolotl Olo lächelt am Seegrund, vor ihm liegen ein paar Steine, daneben schwimmt Fisch Flitz" width="720" height="405" loading="lazy"></a>
+  <p class="t-card"><a href="../folgen/alles-gut-olo.html">Alles gut, Olo?</a></p>
+  <p class="t-small muted">Jetzt auf YouTube · 4 ½ Minuten</p>
+  
+  <a class="link" href="../folgen/alles-gut-olo.html">Geschichte ansehen</a>
+</article>
+<article class="card card--open span-6">
+  <a class="panel panel--top" href="../folgen/runa-lacht.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="../bilder/04_runa.jpg" alt="Zwei Papageientaucher liegen bäuchlings im Sand und sehen einander an" width="720" height="405" loading="lazy"></a>
+  <p class="t-card"><a href="../folgen/runa-lacht.html">Runa lacht</a></p>
+  <p class="t-small muted">Jetzt auf YouTube · etwa 6 Minuten</p>
+  
+  <a class="link" href="../folgen/runa-lacht.html">Geschichte ansehen</a>
+</article>
+</div>
+
+  </div>
+</section>
 </main>
 
-<footer class="fuss">
-  <div class="rahmen">
-    <span>© Ronald Markworth</span>
-    <nav aria-label="Rechtliches">
-      <a href="../kontakt.html">Kontakt</a>
-      <a href="../impressum.html">Impressum</a>
-      <a href="../datenschutz.html">Datenschutz</a>
-      <a href="https://roncartoons.de/">roncartoons.de</a>
-    </nav>
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Gute Nacht.</h2>
+        <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="../"><img src="../bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+          <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="../geschichten.html">Alle Geschichten</a></li><li><a href="../piet.html">Piet</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="../#eltern">Für Eltern</a></li><li><a href="../#fragen">Fragen</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="../kontakt.html">Kontakt</a></li><li><a href="../impressum.html">Impressum</a></li><li><a href="../datenschutz.html">Datenschutz</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; Ronald Markworth</span>
+        <div class="socials"></div>
+      </div>
+    </div>
   </div>
 </footer>
+<nav class="actionbar" aria-label="Schnellaktion"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></nav>
+
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
 </body>
 </html>
