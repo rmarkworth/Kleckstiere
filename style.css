@@ -64,7 +64,7 @@ main > section > .k-band__text.wrap { height: auto; position: absolute; left: 0;
 .k-band__text p { color: #faf6ee; font-size: var(--t-lead); line-height: 1.5; }
 main > section.k-band--schluss.k-band--schluss { height: clamp(360px, 62svh, 640px); }
 main > section.k-band--schmal.k-band--schmal { height: clamp(140px, 30svh, 260px); }
-@media (max-width: 767px) { main > section.k-band.k-band { height: 45svh; min-height: 300px; } main > section.k-band--schluss.k-band--schluss { height: auto; min-height: 420px; } main > section > .k-band__text.wrap { position: relative; margin-top: 140px; } }
+@media (max-width: 767px) { main > section.k-band.k-band { height: auto; min-height: max(300px, 45svh); } main > section.k-band--schluss.k-band--schluss { height: auto; min-height: 420px; } main > section > .k-band__text.wrap { position: relative; margin-top: 140px; padding-top: 48px; } }
 
 /* Kopf der Startseite (A): volle Fensterhöhe, Text direkt auf dem Bild */
 .k-hero { position: relative; height: calc(100svh - var(--nav)); min-height: 520px; overflow: hidden; background: var(--k-nacht); color: #faf6ee; --ink: #faf6ee; }
@@ -91,6 +91,7 @@ main > section > .k-kopf__text.wrap { height: auto; position: absolute; left: 0;
 .k-kopf h1 { color: #faf6ee; }
 .k-kopf .hero__lead { color: #faf6ee; }
 .k-kopf .hero__crumb, .k-kopf .hero__crumb a { color: #faf6ee; }
+.k-kopf .hero__crumb { align-self: flex-start; justify-self: start; width: fit-content; background: rgba(20, 35, 70, .78); padding: 4px 10px; border-radius: 6px; }
 .k-kopf .link { color: #faf6ee; }
 @media (max-width: 767px) { .k-kopf, .k-kopf--band, .k-kopf--404 { height: auto; min-height: 520px; } main > section > .k-kopf__text.wrap { position: relative; margin-top: 160px; } }
 
