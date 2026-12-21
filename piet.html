@@ -48,9 +48,6 @@
 </style>
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +74,7 @@
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
     <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
-    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="geschichten.html">Geschichten</a></div><div class="nav__item"><a class="nav__link" href="piet.html" aria-current="page">Piet</a></div><div class="nav__item"><a class="nav__link" href="./#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="./#fragen">Fragen</a></div></nav>
+    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="geschichten.html">Geschichten<svg class="chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nav__menu"><div class="wrap"><ul class="k-menu"><li><a href="folgen/es-zieht.html">Es zieht</a></li><li><a href="folgen/das-runde-ding.html">Das runde Ding</a></li><li><a href="folgen/runa-lacht.html">Runa lacht</a></li><li><a href="folgen/mato-macht-zu.html">Mato macht zu</a></li><li><a href="folgen/alles-gut-olo.html">Alles gut, Olo?</a></li><li><a href="folgen/pummel-steckt-fest.html">Pummel steckt fest</a></li><li class="k-menu__alle"><a href="geschichten.html">Alle Geschichten</a></li></ul></div></div></div><div class="nav__item"><a class="nav__link" href="piet.html" aria-current="page">Piet</a></div><div class="nav__item"><a class="nav__link" href="./#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="./#fragen">Fragen</a></div></nav>
     <div class="nav__actions"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -85,51 +82,26 @@
   </div>
 </header>
 
-<main id="top" class="m-mitte piet-seite">
-<section class="hero hero--split" data-enter aria-labelledby="hero-h">
-  <div class="wrap"><div class="hero-text grid hero__grid">
-    <div class="hero__text span-5">
-      <h1 id="hero-h">Gute&shy;nacht&shy;geschichten mit Piet, dem Felsenpinguin</h1>
-      <p class="hero__lead">Piet ist der erste Held bei den Kleckstieren, der immer wiederkommt. Hier steht, wer er ist und welche Gutenachtgeschichten es mit ihm gibt, für Kinder von 3 bis 7 Jahren, rund fünf Minuten lang.</p>
-      <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
-    </div>
-    <div class="hero__media span-6 start-7">
-      <div class="frame frame--photo frame--paper" style="--ratio: 49.6%"><img class="frame__img frame__img--contain" src="bilder/piet_titel.webp" alt="Der kleine Felsenpinguin Piet mit gelben Federbüscheln über den Augen" width="1000" height="496" fetchpriority="high"></div>
-    </div>
-  </div></div>
-</section>
-
-<section class="section" id="wer" aria-labelledby="wer-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="wer-h">Wer ist Piet?</h2></div>
-        <p class="t-lead">Piet ist ein junger Felsenpinguin. Er ist klein, hat einen schwarzen Rücken, einen weißen Bauch und rote Augen. Über jedem Auge trägt er ein Büschel langer gelber Federn. Ist Piet aufgeregt, stehen sie ab. Ist er müde, hängen sie herunter.</p>
-        <p class="t-lead">Piet läuft nicht. Er hüpft, mit beiden Füßen zugleich. Hopp. Hopp. Hopp. So kommt er jeden Abend die zwanzig Stufen hinauf, vom Wasser bis zu seinem Nest ganz oben auf der Klippe.</p>
-      </div>
-      <figure class="frame frame--photo frame--w90 span-6 start-7" data-moment="picture-develops"><img class="frame__img" src="bilder/10_piet-und-der-flache-strand_1.jpg" srcset="bilder/10_piet-und-der-flache-strand_1_640.jpg 640w, bilder/10_piet-und-der-flache-strand_1.jpg 1280w" sizes="(max-width: 639px) 342px, 1280px" alt="Piet und die anderen Felsenpinguine auf der Klippe" width="1280" height="720" loading="lazy"></figure>
-    </div>
+<main id="top">
+<section class="k-kopf k-dunkel" aria-labelledby="hero-h">
+  <div class="k-kopf__bild"><img src="bilder/s10_3_1280.jpg" srcset="bilder/s10_3_640.jpg 640w, bilder/s10_3_1280.jpg 1280w, bilder/s10_3_1920.jpg 1920w" sizes="100vw" alt="Felsenpinguin Piet sitzt allein am flachen Strand, hinter ihm geht die Sonne über dem Meer unter" width="1920" height="1080" fetchpriority="high" style="object-position: Am Abend wird es still."></div>
+  <div class="k-kopf__text wrap" data-enter>
+    <h1 id="hero-h">Gute&shy;nacht&shy;geschichten mit Piet, dem Felsenpinguin</h1>
+    <p class="hero__lead">Piet ist der erste Held bei den Kleckstieren, der immer wiederkommt. Hier steht, wer er ist und welche Gutenachtgeschichten es mit ihm gibt, für Kinder von 3 bis 7 Jahren, rund fünf Minuten lang.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
   </div>
 </section>
 
-<section class="section" id="freunde" aria-labelledby="freunde-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="freunde-h">Wer gehört zu Piet?</h2></div>
-        <p class="t-lead">Ebbe ist Piets kleine Schwester. Sie ist noch ein Küken in grauem Flaum, rund und ohne gelbe Federn. Schwimmen kann sie noch nicht, darum bleibt sie am Nest und wartet auf Piet.</p>
-        <p class="t-lead">Oben auf der Klippe wohnen auch alle anderen Pinguine, dicht an dicht. Dort ist es eng und laut. Und unten am Strand liegt oft ein großer grauer See-Elefant. Er ist freundlich und fast immer müde.</p>
-      </div>
-      <div class="frame frame--photo frame--paper span-6 start-7" style="--ratio: 85%"><img class="frame__img frame__img--contain" src="bilder/piet_ebbe.webp" alt="Ebbe, ein rundes Pinguinküken in grauem Flaum" width="480" height="618" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section piet-karte" id="geschichten" aria-labelledby="pg-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5"><div class="section-head"><h2 id="pg-h">Gute&shy;nacht&shy;geschichten mit Piet</h2><p>Jede Geschichte mit Piet steht für sich. Du kannst mit jeder anfangen. Weitere Geschichten mit Piet sind in Arbeit. Neue Folgen erscheinen freitags und sonntags um 17 Uhr auf YouTube.</p></div></div>
-      <div class="span-6 start-7"><article class="card card--open span-12">
+<section class="k-s k-split  bg-papier " id="wer" aria-labelledby="wer-h"><div class="k-split__bild"><img src="bilder/s10_1_1280.jpg" srcset="bilder/s10_1_640.jpg 640w, bilder/s10_1_1280.jpg 1280w, bilder/s10_1_1920.jpg 1920w" sizes="(max-width: 767px) 100vw, 50vw" alt="Oben auf der Klippe stehen Felsenpinguine mit gelben Federbüscheln, in ihrer Mitte spricht Piet mit dem grauen Küken Ebbe" width="1920" height="1080" loading="lazy" style="object-position: „Ebbe, morgen ziehe ich an den Strand.“"></div><div class="k-split__text"><div class="section-head"><h2 id="wer-h">Wer ist Piet?</h2></div>
+      <p class="t-lead">Piet ist ein junger Felsenpinguin. Er ist klein, hat einen schwarzen Rücken, einen weißen Bauch und rote Augen. Über jedem Auge trägt er ein Büschel langer gelber Federn. Ist Piet aufgeregt, stehen sie ab. Ist er müde, hängen sie herunter.</p>
+      <p class="t-lead">Piet läuft nicht. Er hüpft, mit beiden Füßen zugleich. Hopp. Hopp. Hopp. So kommt er jeden Abend die zwanzig Stufen hinauf, vom Wasser bis zu seinem Nest ganz oben auf der Klippe.</p></div></section>
+<section class="k-s k-split k-split--bildlinks bg-rosa k-split--frei" id="freunde" aria-labelledby="freunde-h"><div class="k-split__bild"><img class="k-split__frei" src="bilder/piet_ebbe.webp" alt="Ebbe, ein rundes Pinguinküken in grauem Flaum" width="480" height="618" loading="lazy"></div><div class="k-split__text"><div class="section-head"><h2 id="freunde-h">Wer gehört zu Piet?</h2></div>
+      <p class="t-lead">Ebbe ist Piets kleine Schwester. Sie ist noch ein Küken in grauem Flaum, rund und ohne gelbe Federn. Schwimmen kann sie noch nicht, darum bleibt sie am Nest und wartet auf Piet.</p>
+      <p class="t-lead">Oben auf der Klippe wohnen auch alle anderen Pinguine, dicht an dicht. Dort ist es eng und laut. Und unten am Strand liegt oft ein großer grauer See-Elefant. Er ist freundlich und fast immer müde.</p></div></section>
+<section class="k-s bg-ocker " id="geschichten" aria-labelledby="pg-h"><div class="wrap">
+    <div class="section-head"><h2 id="pg-h">Gute&shy;nacht&shy;geschichten mit Piet</h2><p>Jede Geschichte mit Piet steht für sich. Du kannst mit jeder anfangen. Weitere Geschichten mit Piet sind in Arbeit. Neue Folgen erscheinen freitags und sonntags um 17 Uhr auf YouTube.</p></div>
+    <div class="grid karten">
+<article class="card card--open span-6">
   <div class="panel panel--top"><img class="frame__img" src="bilder/10_piet-und-der-flache-strand.jpg" alt="Felsenpinguin Piet mit gelben Federn über den Augen liegt bäuchlings am flachen Sandstrand, daneben liegt ein großer grauer See-Elefant" width="720" height="405" loading="lazy"></div>
   <p class="t-card">Piet und der flache Strand</p>
   <p class="t-small muted">Ab 08.01.2027 auf YouTube · etwa 6 Minuten</p>
@@ -137,62 +109,37 @@
   
 </article>
 </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="echt" aria-labelledby="echt-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="echt-h">Gibt es Felsenpinguine wirklich?</h2></div>
-        <p class="t-lead">Ja. Felsenpinguine tragen wirklich gelbe Federbüschel über roten Augen, und sie sind klein, etwa einen halben Meter hoch. Sie brüten in großen Gruppen, oft hoch oben an Klippen. Und sie watscheln nicht über die Felsen, sie hüpfen. Auf Englisch heißen sie deshalb Rockhopper, Felsenhüpfer.</p>
-        <p class="t-lead">Erfunden ist, dass es genau zwanzig Stufen sind und dass ein Pinguin sprechen kann.</p>
-      </div>
-      <div class="frame frame--photo frame--w90 span-6 start-7"><img class="frame__img" src="bilder/10_piet-und-der-flache-strand_2.jpg" srcset="bilder/10_piet-und-der-flache-strand_2_640.jpg 640w, bilder/10_piet-und-der-flache-strand_2.jpg 1280w" sizes="(max-width: 639px) 342px, 1280px" alt="Piet am Strand neben dem großen grauen See-Elefanten" width="1280" height="720" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="eltern" aria-labelledby="eltern-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="eltern-h">Für Eltern</h2></div>
-        <p class="t-lead">Piet probiert gern etwas aus und merkt dabei, was ihm wichtig ist. Die Geschichten sind ruhig erzählt, dauern rund fünf Minuten und enden mit „Gute Nacht.“ Weil Piet wiederkommt, können Kinder ihn schnell wiedererkennen, am gelben Schopf und am Hüpfen: Hopp. Hopp. Hopp.</p>
-        <p><a class="link" href="geschichten.html">Alle Geschichten ansehen</a></p>
-      </div>
-      <div class="frame frame--photo frame--paper frame--klecks span-6 start-7"><img class="frame__img frame__img--contain" src="bilder/klecks_schlaf_gross.webp" alt="Der schlafende Klecks" width="760" height="665" loading="lazy"></div>
-    </div>
+</div></section>
+<section class="k-s k-split  bg-eis " id="echt" aria-labelledby="echt-h"><div class="k-split__bild"><img src="bilder/s10_2_1280.jpg" srcset="bilder/s10_2_640.jpg 640w, bilder/s10_2_1280.jpg 1280w, bilder/s10_2_1920.jpg 1920w" sizes="(max-width: 767px) 100vw, 50vw" alt="Ein großer grauer See-Elefant schläft am Sandstrand, daneben steht der kleine Felsenpinguin Piet" width="1920" height="1080" loading="lazy" style="object-position: Piet versucht es auf der anderen Seite."></div><div class="k-split__text"><div class="section-head"><h2 id="echt-h">Gibt es Felsenpinguine wirklich?</h2></div>
+      <p class="t-lead">Ja. Felsenpinguine tragen wirklich gelbe Federbüschel über roten Augen, und sie sind klein, etwa einen halben Meter hoch. Sie brüten in großen Gruppen, oft hoch oben an Klippen. Und sie watscheln nicht über die Felsen, sie hüpfen. Auf Englisch heißen sie deshalb Rockhopper, Felsenhüpfer.</p>
+      <p class="t-lead">Erfunden ist, dass es genau zwanzig Stufen sind und dass ein Pinguin sprechen kann.</p></div></section>
+<section class="k-s bg-papier " id="eltern" aria-labelledby="eltern-h"><div class="wrap">
+    <div class="k-schmal"><div class="section-head"><h2 id="eltern-h">Für Eltern</h2></div>
+    <p class="t-lead">Piet probiert gern etwas aus und merkt dabei, was ihm wichtig ist. Die Geschichten sind ruhig erzählt, dauern rund fünf Minuten und enden mit „Gute Nacht.“ Weil Piet wiederkommt, können Kinder ihn schnell wiedererkennen, am gelben Schopf und am Hüpfen: Hopp. Hopp. Hopp.</p>
+    <p><a class="link" href="geschichten.html">Alle Geschichten ansehen</a></p></div></div></section>
+<section class="k-band k-band--schluss k-dunkel" id="gutenacht" aria-labelledby="close-h">
+  <div class="k-band__bild" aria-hidden="false"><picture><source media="(max-width: 700px)" srcset="bilder/hero_nacht_hoch.jpg"><img src="bilder/hero_nacht.jpg" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" style="object-position: 50% 38%" width="2000" height="1116" loading="lazy"></picture></div>
+  <div class="k-band__text wrap">
+    <h2 id="close-h">Gute Nacht.</h2>
+    <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+    <div class="btn-row"><a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
   </div>
 </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer k-foot" id="contact" aria-label="Fuß der Seite">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Gute Nacht.</h2>
-        <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+    <div class="grid">
+      <div class="span-4 stack-4">
+        <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+        <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
       </div>
-      <a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="geschichten.html">Alle Geschichten</a></li><li><a href="piet.html">Piet</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="./#eltern">Für Eltern</a></li><li><a href="./#fragen">Fragen</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
     </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
-          <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
-        </div>
-        <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="geschichten.html">Alle Geschichten</a></li><li><a href="piet.html">Piet</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="./#eltern">Für Eltern</a></li><li><a href="./#fragen">Fragen</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
-      </div>
-      <div class="footer__legal">
-        <span>&copy; Ronald Markworth</span>
-        <div class="socials"></div>
-      </div>
-    </div>
+    <div class="footer__legal"><span>&copy; Ronald Markworth</span><div class="socials"></div></div>
   </div>
 </footer>
 <nav class="actionbar" aria-label="Schnellaktion"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></nav>

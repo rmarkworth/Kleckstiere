@@ -152,11 +152,11 @@
 </script>
 </head>
 <body>
-<header class="nav nav--split">
+<header class="nav nav--split nav--over">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Zum Inhalt</a>
     <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
-    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="geschichten.html">Geschichten</a></div><div class="nav__item"><a class="nav__link" href="piet.html">Piet</a></div><div class="nav__item"><a class="nav__link" href="./#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="./#fragen">Fragen</a></div></nav>
+    <nav class="nav__links" aria-label="Hauptmenü"><div class="nav__item"><a class="nav__link" href="geschichten.html">Geschichten<svg class="chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nav__menu"><div class="wrap"><ul class="k-menu"><li><a href="folgen/es-zieht.html">Es zieht</a></li><li><a href="folgen/das-runde-ding.html">Das runde Ding</a></li><li><a href="folgen/runa-lacht.html">Runa lacht</a></li><li><a href="folgen/mato-macht-zu.html">Mato macht zu</a></li><li><a href="folgen/alles-gut-olo.html">Alles gut, Olo?</a></li><li><a href="folgen/pummel-steckt-fest.html">Pummel steckt fest</a></li><li class="k-menu__alle"><a href="geschichten.html">Alle Geschichten</a></li></ul></div></div></div><div class="nav__item"><a class="nav__link" href="piet.html">Piet</a></div><div class="nav__item"><a class="nav__link" href="./#eltern">Für Eltern</a></div><div class="nav__item"><a class="nav__link" href="./#fragen">Fragen</a></div></nav>
     <div class="nav__actions"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -165,31 +165,20 @@
 </header>
 
 <main id="top">
-<section class="hero hero--film" data-enter aria-labelledby="hero-h">
-  <div class="wrap"><div class="hero-text hero__in">
-    <div class="hero__media hero__fill">
-      <picture><source media="(max-width: 700px)" srcset="bilder/hero_nacht_hoch.jpg"><img src="bilder/hero_nacht.jpg" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" style="--ly-pos: 50% 60%" width="2000" height="1116" fetchpriority="high"></picture>
-      <div class="hero__over">
-        <div>
-          <p class="hero__kicker">Gemalte Tiergeschichten zum Einschlafen</p>
-          <h1 id="hero-h">Gemalte Gute&shy;nacht&shy;geschichten für Kinder</h1>
-          <p class="hero__lead">Kurze Gutenachtgeschichten für Kinder von 3 bis 7 Jahren. Ruhig erzählt, freitags und sonntags neu, mit „Gute Nacht.“ am Ende.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="geschichten.html">Alle Geschichten ansehen</a></div>
-        </div>
-      </div>
-    </div>
-  </div></div>
-</section>
-
-<section class="section statement" id="klecks" data-moment="word-highlight" aria-label="Aus einem Klecks wird ein Tier">
-  <div class="wrap">
-    <p class="mo-wh__text">Ein <strong>Klecks</strong> Farbe, zwei Punktaugen, und schon ist da ein Tier. So fängt bei uns jede Geschichte an: mit einem Klecks, der zum Helden wird.</p>
+<section class="k-hero" aria-labelledby="hero-h">
+  <div class="k-hero__bild"><picture><source media="(max-width: 700px)" srcset="bilder/hero_nacht_hoch.jpg"><img src="bilder/hero_nacht.jpg" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" style="object-position: 50% 60%" width="2000" height="1116" fetchpriority="high"></picture></div>
+  <div class="k-hero__text wrap" data-enter>
+    <p class="hero__kicker">Gemalte Tiergeschichten zum Einschlafen</p>
+    <h1 id="hero-h">Gemalte Gute&shy;nacht&shy;geschichten für Kinder</h1>
+    <p class="hero__lead">Kurze Gutenachtgeschichten für Kinder von 3 bis 7 Jahren. Ruhig erzählt, freitags und sonntags neu, mit „Gute Nacht.“ am Ende.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div>
   </div>
 </section>
 
-<section class="section" id="werden" aria-labelledby="werden-h" style="--hm: 2">
+<section class="k-s bg-papier" id="klecks" aria-labelledby="werden-h">
   <div class="wrap">
-    <div class="grid grid--top">
+    <div data-moment="word-highlight"><p class="mo-wh__text">Ein <strong>Klecks</strong> Farbe, zwei Punktaugen, und schon ist da ein Tier. So fängt bei uns jede Geschichte an: mit einem Klecks, der zum Helden wird.</p></div>
+    <div class="grid grid--top k-werden">
       <div class="span-5">
         <div class="section-head"><h2 id="werden-h">Jede Geschichte beginnt mit einem Klecks</h2></div>
         <p class="t-lead">Jede Folge erzählt von einem anderen Tier. Von einem Eisbären, der nichts hergeben mag. Von einem Axolotl, der immer lächelt. Von einem Gürteltier, das sich bei jedem Rascheln zusammenrollt. Jedes hat etwas, das Kinder von sich selbst kennen, und jedes findet bis zum Abend einen Weg.</p>
@@ -199,10 +188,9 @@
     </div>
   </div>
 </section>
-
-<section class="section" id="geschichten" aria-labelledby="geschichten-h" style="--hm: 2">
-  <div class="wrap">
-    <div class="section-head section-head--row"><div><h2 id="geschichten-h">Die neuesten Gute&shy;nacht&shy;geschichten</h2><p>Jede Geschichte steht für sich. Du kannst mit jeder anfangen.</p></div><a class="link" href="geschichten.html">Alle Geschichten ansehen</a></div>
+<section class="k-band " id="geschichten" aria-labelledby="geschichten-h"><div class="k-band__bild"><img src="bilder/s06_2_1280.jpg" srcset="bilder/s06_2_640.jpg 640w, bilder/s06_2_1280.jpg 1280w, bilder/s06_2_1920.jpg 1920w" sizes="100vw" alt="Eine weiße Ziege steht auf einem Brett an der Scheunenwand, darunter ein braunes Pferd und das Wollschwein" width="1920" height="1080" loading="lazy" style="object-position: Die Ziege versucht es mit ihrem Bart."></div><div class="k-band__text wrap"><h2 id="geschichten-h">Die neuesten Gute&shy;nacht&shy;geschichten</h2></div></section>
+<section class="k-s bg-ocker " id="neueste"><div class="wrap">
+    <div class="section-head section-head--row"><p>Jede Geschichte steht für sich. Du kannst mit jeder anfangen.</p><a class="link" href="geschichten.html">Alle Geschichten ansehen</a></div>
     <div class="grid karten">
 <article class="card card--open span-4">
   <a class="panel panel--top" href="folgen/es-zieht.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="bilder/06_es-zieht.jpg" alt="Wollschwein Borste liegt im Stroh einer alten Scheune, vor ihm sitzt eine kleine Haselmaus" width="720" height="405" loading="lazy"></a>
@@ -225,84 +213,75 @@
   
   <a class="link" href="folgen/runa-lacht.html">Geschichte ansehen</a>
 </article>
+<article class="card card--open span-4">
+  <a class="panel panel--top" href="folgen/mato-macht-zu.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="bilder/03_mato.jpg" alt="Gürteltier Mato späht mit einem Auge aus seiner Kugel, die kleine Eule Nuni steht im Bach" width="720" height="405" loading="lazy"></a>
+  <p class="t-card"><a href="folgen/mato-macht-zu.html">Mato macht zu</a></p>
+  <p class="t-small muted">Jetzt auf YouTube · gut 5 Minuten</p>
+  
+  <a class="link" href="folgen/mato-macht-zu.html">Geschichte ansehen</a>
+</article>
+<article class="card card--open span-4">
+  <a class="panel panel--top" href="folgen/alles-gut-olo.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="bilder/02_olo.jpg" alt="Axolotl Olo lächelt am Seegrund, vor ihm liegen ein paar Steine, daneben schwimmt Fisch Flitz" width="720" height="405" loading="lazy"></a>
+  <p class="t-card"><a href="folgen/alles-gut-olo.html">Alles gut, Olo?</a></p>
+  <p class="t-small muted">Jetzt auf YouTube · 4 ½ Minuten</p>
+  
+  <a class="link" href="folgen/alles-gut-olo.html">Geschichte ansehen</a>
+</article>
+<article class="card card--open span-4">
+  <a class="panel panel--top" href="folgen/pummel-steckt-fest.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="bilder/01_pummel.jpg" alt="Eisbär Pummel steckt im Eisloch und hält einen Arm voll Fische fest, vier Pinguine gehen vorbei" width="720" height="405" loading="lazy"></a>
+  <p class="t-card"><a href="folgen/pummel-steckt-fest.html">Pummel steckt fest</a></p>
+  <p class="t-small muted">Jetzt auf YouTube · knapp 5 Minuten</p>
+  
+  <a class="link" href="folgen/pummel-steckt-fest.html">Geschichte ansehen</a>
+</article>
 </div>
-
-  </div>
-</section>
-
-<section class="section" id="eltern" aria-labelledby="eltern-h" style="--hm: 2">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-6">
-        <div class="section-head"><h2 id="eltern-h">Für Eltern: ruhig bis zum letzten Bild</h2></div>
-        <p>Kleckstiere sind für die halbe Stunde vor dem Schlafen gemacht: wenn der Tag laut war und es leiser werden soll. Deshalb ist hier alles langsam, die Bilder, die Stimme und das Ende.</p>
-        <ul class="rows eltern__liste">
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_eisblau.webp" alt="" width="72" height="72" loading="lazy">3 bis 7 Jahre<small>Einfache Geschichten über Teilen, Mut und Gefühle, mit Tieren, die man gleich gernhat.</small></span></li>
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_ocker.webp" alt="" width="72" height="72" loading="lazy">Rund 5 Minuten<small>Kurz genug für den Abend, lang genug zum Eindösen. Manche Geschichte braucht etwas länger, keine mehr als zehn Minuten.</small></span></li>
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_rosa.webp" alt="" width="72" height="72" loading="lazy">Gemalt, nicht gehetzt<small>Aquarell mit feiner Tuschelinie, langsame Bilder, eine warme Erzählstimme.</small></span></li>
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_moos.webp" alt="" width="72" height="72" loading="lazy">Ohne Zeigefinger<small>Kein Schreck, keine schnellen Schnitte, keine Belehrung. Am Ende heißt es „Gute Nacht.“</small></span></li>
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_eisblau.webp" alt="" width="72" height="72" loading="lazy">Mit Untertiteln<small>Jede Folge hat deutsche Untertitel zum Einschalten, zum Mitlesen oder für leise Abende.</small></span></li>
-        <li><span class="rows__name"><img class="eltern__klecks" src="bilder/klecks_ocker.webp" alt="" width="72" height="72" loading="lazy">Ein Thema je Geschichte<small>Teilen, Angst, Auslachen, Kummer: Jede Folge dreht sich um etwas, das Kinder kennen. Wer mag, redet danach kurz darüber.</small></span></li>
-        </ul>
-      </div>
-      <div class="frame frame--photo frame--paper frame--figur span-5 start-8"><img class="frame__img frame__img--contain" src="bilder/klecks_figur_gross.webp" alt="Ein blauer Klecks mit zwei Punktaugen, das Zeichen der Kleckstiere" width="760" height="635" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section g2" id="fragen" aria-labelledby="fragen-h">
-  <div class="wrap">
-    <div class="group">
-      <div class="grid grid--top">
-        <div class="span-6">
-          <div class="section-head"><h2 id="fragen-h">Häufige Fragen</h2></div>
-          <div class="faq">
-          <details open><summary>Für welches Alter sind die Geschichten?</summary><p>Für Kinder von etwa 3 bis 7 Jahren. Die Sätze sind kurz, die Handlung ist überschaubar, und es gibt nichts Gruseliges. Jüngere schauen oft einfach den Bildern zu, ältere hören auch gern nur zu.</p></details>
-          <details open><summary>Wie lang ist eine Folge?</summary><p>Die meisten Folgen dauern rund fünf Minuten. Manche Geschichte braucht etwas länger, keine mehr als zehn Minuten.</p></details>
-          <details open><summary>Wann erscheinen neue Folgen?</summary><p>Freitags und sonntags um 17 Uhr auf dem YouTube-Kanal Kleckstiere.</p></details>
-          <details open><summary>Wo kann ich die Geschichten ansehen?</summary><p>Auf YouTube, kostenlos und ohne Anmeldung. Der Kanal ist als „speziell für Kinder“ eingestuft. Deshalb gibt es dort keine Kommentare.</p></details>
-          </div>
-        </div>
-        <div class="frame frame--photo frame--paper frame--klecks span-5 start-8"><img class="frame__img frame__img--contain" src="bilder/klecks_schlaf_gross.webp" alt="Der schlafende Klecks" width="760" height="665" loading="lazy"></div>
-      </div>
-    </div>
-    <div class="grid grid--top">
-      <div class="faq span-6">
-          <details open><summary>Eignen sich die Geschichten zum Einschlafen?</summary><p>Dafür sind sie gemacht. Die Bilder bewegen sich langsam, die Stimme bleibt ruhig, es gibt keine schnellen Schnitte und keine laute Musik. Jede Geschichte endet mit „Gute Nacht.“</p></details>
-          <details open><summary>Muss mein Kind die Folgen in einer bestimmten Reihenfolge sehen?</summary><p>Nein. Jede Folge erzählt eine abgeschlossene Geschichte. Die meisten haben ein eigenes Tier. Nur <a href="piet.html">Piet</a>, der kleine Felsenpinguin, kommt wieder.</p></details>
-          <details open><summary>Gibt es die Geschichten auch nur zum Hören?</summary><p>Noch nicht. Eine Fassung zum Hören ist geplant.</p></details>
-          <details open><summary>Darf ich einen Wunsch für eine Geschichte schicken?</summary><p>Gern. Schreib uns über die <a href="kontakt.html">Kontaktseite</a>, welches Tier dein Kind sich wünscht.</p></details>
-      </div>
-    </div>
+</div></section>
+<section class="k-s k-split  bg-nacht " id="eltern" aria-labelledby="eltern-h"><div class="k-split__bild"><img src="bilder/s06_1_1280.jpg" srcset="bilder/s06_1_640.jpg 640w, bilder/s06_1_1280.jpg 1280w, bilder/s06_1_1920.jpg 1920w" sizes="(max-width: 767px) 100vw, 50vw" alt="In einer Scheune liegen ein Kaltblutpferd, eine Ziege und das lockige Wollschwein Borste im Stroh, ein Huhn steht daneben" width="1920" height="1080" loading="lazy" style="object-position: Abends in der alten Scheune."></div><div class="k-split__text"><div class="section-head"><h2 id="eltern-h">Für Eltern: ruhig bis zum letzten Bild</h2></div>
+      <p>Kleckstiere sind für die halbe Stunde vor dem Schlafen gemacht: wenn der Tag laut war und es leiser werden soll. Deshalb ist hier alles langsam, die Bilder, die Stimme und das Ende.</p>
+      <ul class="k-punkte">
+<li><strong>3 bis 7 Jahre</strong><span>Einfache Geschichten über Teilen, Mut und Gefühle, mit Tieren, die man gleich gernhat.</span></li>
+<li><strong>Rund 5 Minuten</strong><span>Kurz genug für den Abend, lang genug zum Eindösen. Manche Geschichte braucht etwas länger, keine mehr als zehn Minuten.</span></li>
+<li><strong>Gemalt, nicht gehetzt</strong><span>Aquarell mit feiner Tuschelinie, langsame Bilder, eine warme Erzählstimme.</span></li>
+<li><strong>Ohne Zeigefinger</strong><span>Kein Schreck, keine schnellen Schnitte, keine Belehrung. Am Ende heißt es „Gute Nacht.“</span></li>
+<li><strong>Mit Untertiteln</strong><span>Jede Folge hat deutsche Untertitel zum Einschalten, zum Mitlesen oder für leise Abende.</span></li>
+<li><strong>Ein Thema je Geschichte</strong><span>Teilen, Angst, Auslachen, Kummer: Jede Folge dreht sich um etwas, das Kinder kennen. Wer mag, redet danach kurz darüber.</span></li>
+      </ul></div></section>
+<section class="k-band " id="held" aria-labelledby="held-h"><div class="k-band__bild"><img src="bilder/s10_1_1280.jpg" srcset="bilder/s10_1_640.jpg 640w, bilder/s10_1_1280.jpg 1280w, bilder/s10_1_1920.jpg 1920w" sizes="100vw" alt="Oben auf der Klippe stehen Felsenpinguine mit gelben Federbüscheln, in ihrer Mitte spricht Piet mit dem grauen Küken Ebbe" width="1920" height="1080" loading="lazy" style="object-position: 50% 40%"></div><div class="k-band__text wrap"><h2 id="held-h">Ein Held, der wiederkommt</h2><p>Die meisten Geschichten haben ein eigenes Tier. Einer kommt immer wieder: Piet, der kleine Felsenpinguin mit dem gelben Federschopf.</p><div class="btn-row"><a class="btn btn--primary" href="piet.html">Zu Piet<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></div></section>
+<section class="k-s bg-eis g2" id="fragen" aria-labelledby="fragen-h"><div class="wrap">
+    <div class="section-head"><h2 id="fragen-h">Häufige Fragen</h2></div>
+    <div class="faq k-faq">
+        <details open><summary>Für welches Alter sind die Geschichten?</summary><p>Für Kinder von etwa 3 bis 7 Jahren. Die Sätze sind kurz, die Handlung ist überschaubar, und es gibt nichts Gruseliges. Jüngere schauen oft einfach den Bildern zu, ältere hören auch gern nur zu.</p></details>
+        <details open><summary>Wie lang ist eine Folge?</summary><p>Die meisten Folgen dauern rund fünf Minuten. Manche Geschichte braucht etwas länger, keine mehr als zehn Minuten.</p></details>
+        <details open><summary>Wann erscheinen neue Folgen?</summary><p>Freitags und sonntags um 17 Uhr auf dem YouTube-Kanal Kleckstiere.</p></details>
+        <details open><summary>Wo kann ich die Geschichten ansehen?</summary><p>Auf YouTube, kostenlos und ohne Anmeldung. Der Kanal ist als „speziell für Kinder“ eingestuft. Deshalb gibt es dort keine Kommentare.</p></details>
+        <details open><summary>Eignen sich die Geschichten zum Einschlafen?</summary><p>Dafür sind sie gemacht. Die Bilder bewegen sich langsam, die Stimme bleibt ruhig, es gibt keine schnellen Schnitte und keine laute Musik. Jede Geschichte endet mit „Gute Nacht.“</p></details>
+        <details open><summary>Muss mein Kind die Folgen in einer bestimmten Reihenfolge sehen?</summary><p>Nein. Jede Folge erzählt eine abgeschlossene Geschichte. Die meisten haben ein eigenes Tier. Nur <a href="piet.html">Piet</a>, der kleine Felsenpinguin, kommt wieder.</p></details>
+        <details open><summary>Gibt es die Geschichten auch nur zum Hören?</summary><p>Noch nicht. Eine Fassung zum Hören ist geplant.</p></details>
+        <details open><summary>Darf ich einen Wunsch für eine Geschichte schicken?</summary><p>Gern. Schreib uns über die <a href="kontakt.html">Kontaktseite</a>, welches Tier dein Kind sich wünscht.</p></details>
+    </div></div></section>
+<section class="k-band k-band--schluss k-dunkel" id="gutenacht" aria-labelledby="close-h">
+  <div class="k-band__bild" aria-hidden="false"><picture><source media="(max-width: 700px)" srcset="bilder/hero_nacht_hoch.jpg"><img src="bilder/hero_nacht.jpg" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" style="object-position: 50% 38%" width="2000" height="1116" loading="lazy"></picture></div>
+  <div class="k-band__text wrap">
+    <h2 id="close-h">Gute Nacht.</h2>
+    <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+    <div class="btn-row"><a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
   </div>
 </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer k-foot" id="contact" aria-label="Fuß der Seite">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Gute Nacht.</h2>
-        <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
+    <div class="grid">
+      <div class="span-4 stack-4">
+        <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
+        <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
       </div>
-      <a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="geschichten.html">Alle Geschichten</a></li><li><a href="piet.html">Piet</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="./#eltern">Für Eltern</a></li><li><a href="./#fragen">Fragen</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
     </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="./"><img src="bilder/kanalbild.jpg" alt="" width="96" height="96">Kleckstiere</a>
-          <p class="footer__lede">Kleckstiere ist ein Projekt von <a href="https://roncartoons.de/">Ronald Markworth</a>.</p>
-        </div>
-        <div class="span-2 footer__col"><h3>Geschichten</h3><ul><li><a href="geschichten.html">Alle Geschichten</a></li><li><a href="piet.html">Piet</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Für Eltern</h3><ul><li><a href="./#eltern">Für Eltern</a></li><li><a href="./#fragen">Fragen</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Kanal</h3><ul><li><a href="https://www.youtube.com/@kleckstiere">YouTube-Kanal</a></li><li><a href="https://www.instagram.com/kleckstiere">Instagram</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div>
-      </div>
-      <div class="footer__legal">
-        <span>&copy; Ronald Markworth</span>
-        <div class="socials"></div>
-      </div>
-    </div>
+    <div class="footer__legal"><span>&copy; Ronald Markworth</span><div class="socials"></div></div>
   </div>
 </footer>
 <nav class="actionbar" aria-label="Schnellaktion"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen</a></nav>
