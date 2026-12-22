@@ -163,3 +163,22 @@ main > section.k-s.k-split { display: grid; grid-template-columns: 1fr 1fr; alig
 .k-foot .nav__logo { color: var(--ink); }
 .nav--over .nav__toggle { color: currentColor; }
 @media (max-width: 767px) { .k-werden .frame--tall { --ratio: 85%; } }
+
+/* ---------------------------------------------------------------- KEIN ABSCHNEIDEN (Regel Nutzer 2026-12-22)
+   Große Bilder stehen immer ganz da: contain statt cover, nie hinter dem Menü, Text darunter statt darauf.
+   Prüfen mit tools/homepage_schnittpruefung.js. */
+main > section.k-hero.k-hero, main > section.k-kopf.k-kopf, main > section.k-band.k-band { height: auto; min-height: 0; margin: 0; padding: 0; display: block; overflow: visible; background: var(--k-nacht); }
+main > section.k-hero.k-hero:first-child, main > section.k-kopf.k-kopf:first-child, main > section.k-band.k-band:first-child { padding-top: var(--nav); }
+main > section > .k-hero__bild, main > section > .k-kopf__bild, main > section > .k-band__bild { position: static; height: min(56.25vw, calc(100svh - var(--nav))); }
+main > section > :is(.k-hero__bild, .k-kopf__bild, .k-band__bild) > img { position: static; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
+main > section.k-band--schmal > .k-band__bild { height: min(56.25vw, 40svh); }
+main > section > :is(.k-hero__text, .k-kopf__text, .k-band__text).wrap { position: static; margin: 0 auto; padding-block: clamp(24px, 3vw, 40px) clamp(32px, 4vw, 56px); }
+.k-hero__text::before, .k-kopf__text::before, .k-band__text::before { display: none; }
+.k-kopf .hero__crumb { background: none; padding: 0; }
+.k-split__bild { display: flex; align-items: center; min-height: 0; overflow: visible; }
+.k-split__bild img:not(.k-split__frei) { position: static; width: 100%; height: auto; object-fit: contain; }
+.k-split__bild:has(.k-split__frei) { min-height: 420px; }
+@media (max-width: 767px) { .k-split__bild, .k-split--bildlinks .k-split__bild { aspect-ratio: auto; } .k-split__bild:has(.k-split__frei) { min-height: 0; aspect-ratio: 16 / 10; } }
+/* Menü: dunkle Schrift auf hellem Grund, auch wenn die Leiste hell beschriftet ist */
+.nav__menu { --ink: var(--k-tinte); --line: rgba(40, 45, 70, .11); color: var(--k-tinte); }
+.nav__menu a { color: var(--k-tinte); }
