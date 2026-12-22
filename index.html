@@ -48,10 +48,6 @@
 </style>
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
-<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -165,32 +161,21 @@
 </header>
 
 <main id="top">
-<section class="k-hero" aria-labelledby="hero-h">
-  <div class="k-hero__bild"><img src="bilder/s01_3_1280.jpg" srcset="bilder/s01_3_640.jpg 640w, bilder/s01_3_1280.jpg 1280w, bilder/s01_3_1920.jpg 1920w" sizes="100vw" alt="Eisbär Pummel steckt mit den Armen voller Fische in einem Eisloch fest, daneben stehen vier Pinguine" width="1920" height="1080" fetchpriority="high"></div>
-  <div class="k-hero__text wrap" data-enter>
-    <p class="hero__kicker">Gemalte Tiergeschichten zum Einschlafen</p>
-    <h1 id="hero-h">Gemalte Gute&shy;nacht&shy;geschichten für Kinder</h1>
-    <p class="hero__lead">Kurze Gutenachtgeschichten für Kinder von 3 bis 7 Jahren. Ruhig erzählt, freitags und sonntags neu, mit „Gute Nacht.“ am Ende.</p>
-    <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div>
-  </div>
-</section>
+<section class="k-szene" aria-labelledby="hero-h" style="--schleier: 24, 48, 96"><picture><source media="(max-width: 899px)" srcset="bilder/sz/01_kopf_h720.jpg 720w, bilder/sz/01_kopf_h1080.jpg 1080w" sizes="100vw"><img src="bilder/sz/01_kopf_q1800.jpg" srcset="bilder/sz/01_kopf_q1200.jpg 1200w, bilder/sz/01_kopf_q1800.jpg 1800w, bilder/sz/01_kopf_q2400.jpg 2400w" sizes="100vw" width="2400" height="1200" alt="Eisbär Pummel und Pinguin Pips schlafen im Mondlicht auf der Eisscholle, drei Pinguine stehen daneben" fetchpriority="high"></picture><div class="k-szene__text"><p>Gemalte Tiergeschichten zum Einschlafen</p><h1 id="hero-h">Gemalte Gute&shy;nacht&shy;geschichten für Kinder</h1><p class="k-lang">Kurze Gutenachtgeschichten für Kinder von 3 bis 7 Jahren. Ruhig erzählt, freitags und sonntags neu, mit „Gute Nacht.“ am Ende.</p><div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div></div></section>
+<section class="k-unter" style="--schleier: 24, 48, 96"><p>Kurze Gutenachtgeschichten für Kinder von 3 bis 7 Jahren. Ruhig erzählt, freitags und sonntags neu, mit „Gute Nacht.“ am Ende.</p><div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div></section>
 
 <section class="k-s bg-papier" id="klecks" aria-labelledby="werden-h">
   <div class="wrap">
-    <div data-moment="word-highlight"><p class="mo-wh__text">Ein <strong>Klecks</strong> Farbe, zwei Punktaugen, und schon ist da ein Tier. So fängt bei uns jede Geschichte an: mit einem Klecks, der zum Helden wird.</p></div>
-    <div class="grid grid--top k-werden">
-      <div class="span-5">
-        <div class="section-head"><h2 id="werden-h">Jede Geschichte beginnt mit einem Klecks</h2></div>
-        <p class="t-lead">Jede Folge erzählt von einem anderen Tier. Von einem Eisbären, der nichts hergeben mag. Von einem Axolotl, der immer lächelt. Von einem Gürteltier, das sich bei jedem Rascheln zusammenrollt. Jedes hat etwas, das Kinder von sich selbst kennen, und jedes findet bis zum Abend einen Weg.</p>
-      </div>
-      <figure class="frame frame--photo frame--paper frame--tall span-3 start-7" data-moment="picture-develops"><img class="frame__img frame__img--contain" src="bilder/werden_pummel.webp" alt="Aus einem eisblauen Klecks wird Eisbär Pummel" width="520" height="405" loading="lazy"></figure>
-      <div class="frame frame--photo frame--paper frame--tall span-3"><img class="frame__img frame__img--contain" src="bilder/werden_olo.webp" alt="Aus einem rosa Klecks wird Axolotl Olo" width="520" height="396" loading="lazy"></div>
+    <div class="grid grid--top">
+      <div class="span-5"><h2 id="werden-h">Jede Geschichte beginnt mit einem Klecks</h2></div>
+      <div class="span-7"><p class="t-lead">Jede Folge erzählt von einem anderen Tier. Von einem Eisbären, der nichts hergeben mag. Von einem Axolotl, der immer lächelt. Von einem Gürteltier, das sich bei jedem Rascheln zusammenrollt. Jedes hat etwas, das Kinder von sich selbst kennen, und jedes findet bis zum Abend einen Weg.</p></div>
     </div>
+    <div class="k-tiere"><a class="k-tier" href="folgen/pummel-steckt-fest.html"><img src="bilder/sz/01_kleckstier.webp" width="1040" height="960" alt="Aus einem eisblauen Klecks wird Eisbär Pummel" loading="lazy"></a><a class="k-tier" href="folgen/alles-gut-olo.html"><img src="bilder/sz/02_kleckstier.webp" width="1040" height="960" alt="Aus einem rosa Klecks wird Axolotl Olo" loading="lazy"></a></div>
   </div>
 </section>
-<section class="k-band " id="geschichten" aria-labelledby="geschichten-h"><div class="k-band__bild"><img src="bilder/s02_3_1280.jpg" srcset="bilder/s02_3_640.jpg 640w, bilder/s02_3_1280.jpg 1280w, bilder/s02_3_1920.jpg 1920w" sizes="100vw" alt="Axolotl Olo und der Fisch Flitz schwimmen zusammen zwischen Wasserpflanzen" width="1920" height="1080" loading="lazy" style="object-position: 50% 50%"></div><div class="k-band__text wrap"><h2 id="geschichten-h">Die neuesten Gute&shy;nacht&shy;geschichten</h2></div></section>
+<section class="k-szene" id="geschichten" aria-labelledby="neu-h" style="--schleier: 10, 62, 68"><picture><source media="(max-width: 899px)" srcset="bilder/sz/02_kopf_h720.jpg 720w, bilder/sz/02_kopf_h1080.jpg 1080w" sizes="100vw"><img src="bilder/sz/02_kopf_q1800.jpg" srcset="bilder/sz/02_kopf_q1200.jpg 1200w, bilder/sz/02_kopf_q1800.jpg 1800w, bilder/sz/02_kopf_q2400.jpg 2400w" sizes="100vw" width="2400" height="1200" alt="Axolotl Olo und der Fisch Flitz schwimmen zusammen zwischen Wasserpflanzen" loading="lazy"></picture><div class="k-szene__text"><h2 id="neu-h">Die neuesten Gute&shy;nacht&shy;geschichten</h2><p class="k-lang">Jede Geschichte steht für sich. Du kannst mit jeder anfangen.</p><div class="btn-row"><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div></div></section>
+<section class="k-unter" style="--schleier: 10, 62, 68"><p>Jede Geschichte steht für sich. Du kannst mit jeder anfangen.</p><div class="btn-row"><a class="btn btn--secondary k-hell" href="geschichten.html">Alle Geschichten ansehen</a></div></section>
 <section class="k-s bg-ocker " id="neueste"><div class="wrap">
-    <div class="section-head section-head--row"><p>Jede Geschichte steht für sich. Du kannst mit jeder anfangen.</p><a class="link" href="geschichten.html">Alle Geschichten ansehen</a></div>
     <div class="grid karten">
 <article class="card card--open span-4">
   <a class="panel panel--top" href="folgen/es-zieht.html" tabindex="-1" aria-hidden="true"><img class="frame__img" src="bilder/06_es-zieht.jpg" alt="Wollschwein Borste liegt im Stroh, daneben sitzt Haselmaus Minz in ihrem Nest" width="720" height="405" loading="lazy"></a>
@@ -236,17 +221,19 @@
 </article>
 </div>
 </div></section>
-<section class="k-s k-split  bg-nacht " id="eltern" aria-labelledby="eltern-h"><div class="k-split__bild"><img src="bilder/s01_1_1280.jpg" srcset="bilder/s01_1_640.jpg 640w, bilder/s01_1_1280.jpg 1280w, bilder/s01_1_1920.jpg 1920w" sizes="(max-width: 767px) 100vw, 50vw" alt="Eisbär Pummel liegt satt auf seiner Eisscholle und hält einen großen Haufen Fische fest" width="1920" height="1080" loading="lazy" style="object-position: 55% 50%"></div><div class="k-split__text"><div class="section-head"><h2 id="eltern-h">Für Eltern: ruhig bis zum letzten Bild</h2></div>
-      <p>Kleckstiere sind für die halbe Stunde vor dem Schlafen gemacht: wenn der Tag laut war und es leiser werden soll. Deshalb ist hier alles langsam, die Bilder, die Stimme und das Ende.</p>
-      <ul class="k-punkte">
+<section class="k-szene" id="eltern" aria-labelledby="eltern-h" style="--schleier: 44, 38, 62"><picture><source media="(max-width: 899px)" srcset="bilder/sz/05_echt_h720.jpg 720w, bilder/sz/05_echt_h1080.jpg 1080w" sizes="100vw"><img src="bilder/sz/05_echt_q1800.jpg" srcset="bilder/sz/05_echt_q1200.jpg 1200w, bilder/sz/05_echt_q1800.jpg 1800w, bilder/sz/05_echt_q2400.jpg 2400w" sizes="100vw" width="2400" height="1200" alt="Weinbergschnecke Trudi unter dem alten Baum am Abend" loading="lazy"></picture><div class="k-szene__text"><h2 id="eltern-h">Für Eltern: ruhig bis zum letzten Bild</h2><p class="k-lang">Kleckstiere sind für die halbe Stunde vor dem Schlafen gemacht: wenn der Tag laut war und es leiser werden soll. Deshalb ist hier alles langsam, die Bilder, die Stimme und das Ende.</p></div></section>
+<section class="k-unter" style="--schleier: 44, 38, 62"><p>Kleckstiere sind für die halbe Stunde vor dem Schlafen gemacht: wenn der Tag laut war und es leiser werden soll. Deshalb ist hier alles langsam, die Bilder, die Stimme und das Ende.</p></section>
+<section class="k-s bg-rosa "><div class="wrap">
+<ul class="k-eltern">
 <li><strong>3 bis 7 Jahre</strong><span>Einfache Geschichten über Teilen, Mut und Gefühle, mit Tieren, die man gleich gernhat.</span></li>
 <li><strong>Rund 5 Minuten</strong><span>Kurz genug für den Abend, lang genug zum Eindösen. Manche Geschichte braucht etwas länger, keine mehr als zehn Minuten.</span></li>
 <li><strong>Gemalt, nicht gehetzt</strong><span>Aquarell mit feiner Tuschelinie, langsame Bilder, eine warme Erzählstimme.</span></li>
 <li><strong>Ohne Zeigefinger</strong><span>Kein Schreck, keine schnellen Schnitte, keine Belehrung. Am Ende heißt es „Gute Nacht.“</span></li>
 <li><strong>Mit Untertiteln</strong><span>Jede Folge hat deutsche Untertitel zum Einschalten, zum Mitlesen oder für leise Abende.</span></li>
 <li><strong>Ein Thema je Geschichte</strong><span>Teilen, Angst, Auslachen, Kummer: Jede Folge dreht sich um etwas, das Kinder kennen. Wer mag, redet danach kurz darüber.</span></li>
-      </ul></div></section>
-<section class="k-band " id="held" aria-labelledby="held-h"><div class="k-band__bild"><img src="bilder/s10_1_1280.jpg" srcset="bilder/s10_1_640.jpg 640w, bilder/s10_1_1280.jpg 1280w, bilder/s10_1_1920.jpg 1920w" sizes="100vw" alt="Felsenpinguin Piet mit gelben Federbüscheln hüpft am Sandstrand, ein Stück weiter liegt der große graue See-Elefant" width="1920" height="1080" loading="lazy" style="object-position: 50% 40%"></div><div class="k-band__text wrap"><h2 id="held-h">Ein Held, der wiederkommt</h2><p>Die meisten Geschichten haben ein eigenes Tier. Einer kommt immer wieder: Piet, der kleine Felsenpinguin mit dem gelben Federschopf.</p><div class="btn-row"><a class="btn btn--primary" href="piet.html">Zu Piet<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></div></section>
+</ul></div></section>
+<section class="k-szene" id="held" aria-labelledby="held-h" style="--schleier: 74, 44, 58"><picture><source media="(max-width: 899px)" srcset="bilder/sz/10_kopf_h720.jpg 720w, bilder/sz/10_kopf_h1080.jpg 1080w" sizes="100vw"><img src="bilder/sz/10_kopf_q1800.jpg" srcset="bilder/sz/10_kopf_q1200.jpg 1200w, bilder/sz/10_kopf_q1800.jpg 1800w, bilder/sz/10_kopf_q2400.jpg 2400w" sizes="100vw" width="2400" height="1200" alt="Felsenpinguin Piet steht am Abendstrand, ein Stück weiter liegt der See-Elefant" loading="lazy"></picture><div class="k-szene__text"><h2 id="held-h">Ein Held, der wiederkommt</h2><p class="k-lang">Die meisten Geschichten haben ein eigenes Tier. Einer kommt immer wieder: Piet, der kleine Felsenpinguin mit dem gelben Federschopf.</p><div class="btn-row"><a class="btn btn--primary" href="piet.html">Zu Piet<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></div></section>
+<section class="k-unter" style="--schleier: 74, 44, 58"><p>Die meisten Geschichten haben ein eigenes Tier. Einer kommt immer wieder: Piet, der kleine Felsenpinguin mit dem gelben Federschopf.</p><div class="btn-row"><a class="btn btn--primary" href="piet.html">Zu Piet<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></section>
 <section class="k-s bg-eis g2" id="fragen" aria-labelledby="fragen-h"><div class="wrap">
     <div class="section-head"><h2 id="fragen-h">Häufige Fragen</h2></div>
     <div class="faq k-faq">
@@ -259,14 +246,8 @@
         <details open><summary>Gibt es die Geschichten auch nur zum Hören?</summary><p>Noch nicht. Eine Fassung zum Hören ist geplant.</p></details>
         <details open><summary>Darf ich einen Wunsch für eine Geschichte schicken?</summary><p>Gern. Schreib uns über die <a href="kontakt.html">Kontaktseite</a>, welches Tier dein Kind sich wünscht.</p></details>
     </div></div></section>
-<section class="k-band k-band--schluss k-dunkel" id="gutenacht" aria-labelledby="close-h">
-  <div class="k-band__bild" aria-hidden="false"><img src="bilder/hero_nacht.jpg" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" width="2000" height="1116" loading="lazy"></div>
-  <div class="k-band__text wrap">
-    <h2 id="close-h">Gute Nacht.</h2>
-    <p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p>
-    <div class="btn-row"><a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
-  </div>
-</section>
+<section class="k-szene" id="gutenacht" aria-labelledby="close-h" style="--schleier: 24, 48, 96"><picture><source media="(max-width: 899px)" srcset="bilder/sz/nacht_leer_h720.jpg 720w, bilder/sz/nacht_leer_h1080.jpg 1080w" sizes="100vw"><img src="bilder/sz/nacht_leer_q1800.jpg" srcset="bilder/sz/nacht_leer_q1200.jpg 1200w, bilder/sz/nacht_leer_q1800.jpg 1800w, bilder/sz/nacht_leer_q2400.jpg 2400w" sizes="100vw" width="2400" height="1200" alt="Eine Eisscholle im Mondlicht, ringsum dunkelblaues Meer" loading="lazy"></picture><div class="k-szene__text"><h2 id="close-h">Gute Nacht.</h2><p>Neue Geschichten kommen freitags und sonntags um 17 Uhr auf den Kanal.</p><div class="btn-row"><a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></div></section>
+<section class="k-unter" style="--schleier: 24, 48, 96"><div class="btn-row"><a class="btn btn--primary btn--xl" href="https://www.youtube.com/@kleckstiere">Auf YouTube ansehen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></section>
 </main>
 
 <footer class="footer k-foot" id="contact" aria-label="Fuß der Seite">
