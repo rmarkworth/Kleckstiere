@@ -15,7 +15,7 @@
 .recht h2 { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); margin: var(--s-6) 0 var(--s-3); }
 .recht p, .recht li { font-size: var(--t-body); line-height: 1.6; max-width: 62ch; }
 .recht p + p, .recht ul { margin-top: var(--s-3); }
-.recht a { text-decoration: underline; text-underline-offset: 3px; }
+.recht a, .k-geschichte p a:not(.link) { text-decoration: underline; text-underline-offset: 3px; }
 .liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
 .liste li { font-size: var(--t-body); }
 .liste a { text-decoration: underline; text-underline-offset: 3px; }
