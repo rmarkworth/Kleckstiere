@@ -1,0 +1,22 @@
+{
+  "name": "Kleckstiere",
+  "short_name": "Kleckstiere",
+  "description": "Gemalte Gutenachtgeschichten für Kinder von 3 bis 7 Jahren.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6ee",
+  "theme_color": "#faf6ee",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "bilder/favicon.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "bilder/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
